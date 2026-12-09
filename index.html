@@ -171,19 +171,22 @@ svg{display:block;max-width:100%}
   position:relative;
   display:inline-flex;
   align-items:center;
-  gap:.55rem;
-  padding:.85rem 1.9rem;
+  justify-content:center;
+  gap:1.1rem;
+  padding:.95rem 2.1rem;
   border:1px solid var(--silver-soft);
   border-radius:2px;
   background:transparent;
   color:#eef3fc;
-  font-family:var(--display);
+  font-family:var(--body);
+  font-weight:500;
   font-size:.95rem;
   cursor:pointer;
   transition:background .25s ease,color .25s ease;
 }
+.cover__open-label{line-height:1.6;letter-spacing:.02em;white-space:nowrap}
 .cover__open:hover{background:var(--silver);color:#0b1530}
-.cover__open svg{width:1rem;height:1rem}
+.cover__open svg{width:.95rem;height:.95rem;flex:none;opacity:.9}
 .cover__hint{font-size:.72rem;color:var(--muted);letter-spacing:.06em}
 .cover.is-opening .cover__inner{transform:scale(1.04);opacity:0}
 .cover.is-opening .cover__const{opacity:0;transition:opacity .8s ease}
@@ -437,7 +440,7 @@ legend{font-size:.72rem;color:var(--muted);padding:0;margin-bottom:.4rem}
   </div>
   <button class="cover__open" id="cover-open" type="button">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.6 6.9 7.4.3-5.8 4.6 2 7.1L12 17.2l-6.2 4.2 2-7.1L2 9.7l7.4-.3z"/></svg>
-    افتح الدعوة
+    <span class="cover__open-label">افتح الدعوة</span>
   </button>
   <p class="cover__hint">دعوة رقمية من درب</p>
 </div>
